@@ -26,13 +26,22 @@ Per realizzare il mio progetto ho bisogno,secondo un ordine prestabilito:
 ### 5)_Ambito_ _del_ _progetto_
 Scomposizione del progetto:
 a) idealizzare il progetto, pensare e annotare ciò che preferire per la realizzazione
+
 b) dopo aver definito il progetto completo, scriverlo in modo ordinato da poter successivamente consegnare
+
 c) parlare con il referente amministrativo del mio appartamento di tutto diò che ho intenzione di fare; se l' esito è negativo non potrò realizzare il mio appartamento
-d)indurre una riunione di condominio per poter riferire l' idea del progetto e tempistiche.
+
+d)indurre una riunione di condominio per poter riferire l' idea del progetto e tempistiche
+
 e)scelta dell' architetto in base alla competenza e non al budget
+
 f)consegnare il progetto cartaceo precedemente scritto all' architetto: lui si occuperà di prendere misure e gestire le mie idee secondo la fisionomia del appartamento
+
 g)scelta dell' impresa edile in base alla competenza e non al budget
+
 h) inzio ristrutturazione del mio appartamento
-i)comprare mobilio e arredamenti. Da preferire piccoli negozi di paese e non siti web.
+
+i)comprare mobilio e arredamenti. Da preferire piccoli negozi di paese e non siti web
+
 i) negli ultimi giorni di lavoro, pensare al trasferimento e alla completazione dell' arredamento
 ###6) _Analisi_ _dei_ _rischi_ 
