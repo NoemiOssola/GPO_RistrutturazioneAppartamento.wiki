@@ -52,4 +52,5 @@ h) inzio ristrutturazione del mio appartamento
 i)comprare mobilio e arredamenti. Da preferire piccoli negozi di paese e non siti web
 
 i) negli ultimi giorni di lavoro, pensare al trasferimento e alla completazione dell' arredamento
-###6) _Analisi_ _dei_ _rischi_ 
+
+### 6) _Analisi_ _dei_ _rischi_ 
