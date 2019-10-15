@@ -1,4 +1,4 @@
-# **PROJECT** **CHARTER:** **Ristrutturazione** **appartamento**#
+#**PROJECT** **CHARTER:** **Ristrutturazione** **appartamento**
 ###  1)_Breve_ _descrizione_ _idea_
 Il progetto che si intende realizzare consiste nel ristrutturare un appartamento rendendolo conforme ai miei gusti personali.
 ###  2)_Benefeci_ _attesi_ _della_ _sua_ _realizzazione_
