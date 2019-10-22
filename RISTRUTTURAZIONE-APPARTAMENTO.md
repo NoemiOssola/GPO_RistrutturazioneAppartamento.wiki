@@ -21,7 +21,7 @@ Obiettivo principale: **Ristrutturare** **appartamento.**
 
 Obiettivi secondari:
 
-- L'appartamento, di grandeza di 40 mq, deve essere previsto di una cucina di media grandezza(10mq) avente un isola rettangolare che mi permetta di usufruirla durante pranzi e cene![Foto_esempiocucina](http://www.ristruttura.eu/wp-content/uploads/2015/08/prd_83977_0128_1389785703151_B.jpg), un salotto relativamente grande che mi permetta di arredare un spazio relax(8 mq), un bagno di media grandezza (3mq), due stanze da letto (una mia personale [10mq] e l' altra per ospiti[7mq]), uno sgabuzzino di media grandezza (2mq) per contenere oggetti per la pulizia e viveri come scatolame e cibi a lunga conservazione.
+- L'appartamento, di grandeza di 40 mq, deve essere previsto di una cucina di media grandezza(10mq) avente un isola rettangolare che mi permetta di usufruirla durante pranzi e cene![Foto_esempiocucina](http://www.ristruttura.eu/wp-content/uploads/2015/08/prd_83977_0128_1389785703151_B.jpg) un salotto relativamente grande che mi permetta di arredare un spazio relax(8 mq), un bagno di media grandezza (3mq), due stanze da letto (una mia personale [10mq] e l' altra per ospiti[7mq]), uno sgabuzzino di media grandezza (2mq) per contenere oggetti per la pulizia e viveri come scatolame e cibi a lunga conservazione.
 - Per realizzare l' appartamento secondo le mie preferenze mi occorre ristrutturare l' appartamento e ridimensionarlo, occorrerà abbattere alcuni muri e ricostruirne altri secondo la mappatura creata dall' architetto.
 - Tutta la casa deve essere arredata secondo uno stile minimalist.
 - L' intero progetto deve essere eseguito entro 3 mesi dal giorno in cui si sono avviati i lavori.
