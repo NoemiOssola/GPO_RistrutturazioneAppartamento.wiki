@@ -1,9 +1,12 @@
 **PROJECT** **CHARTER:** **Ristrutturazione** **appartamento**
-![Foto_progetto](https://vitolavecchia.altervista.org/wp-content/uploads/2017/09/Che-cos%C3%A8-il-project-manager-e-la-gestione-di-un-progetto-960x577.jpg)
+
+![Foto_progetto](https://blog.secretary.it/wp-content/uploads/2019/01/Project-management.jpg)
+
 ###  1)_Breve_ _descrizione_ _idea_
 Il progetto che si intende realizzare consiste nel ristrutturare un appartamento rendendolo conforme ai miei gusti personali.
 ###  2)_Benefeci_ _attesi_ _della_ _sua_ _realizzazione_
 Risultati attesi:
+
 ![Mappatura appartamento](http://www.fondazionemattei.it/j/images/mappa2.jpg)
 * Appartamento ristrutturato, aventi le seguenti caratteristiche: cucina, salotto, bagno,stanze da letto, sgabuzzino.
 * Ogni singola stanza deve essere arredata secondo lo stile minimalist.
