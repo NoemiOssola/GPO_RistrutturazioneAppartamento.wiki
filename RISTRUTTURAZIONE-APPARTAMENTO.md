@@ -1,9 +1,10 @@
-**PROJECT** **CHARTER:** **Ristrutturazione** **appartamento**![Mappatura appartamento](http://www.fondazionemattei.it/j/images/mappa2.jpg)
+**PROJECT** **CHARTER:** **Ristrutturazione** **appartamento**
+![Foto_progetto](https://vitolavecchia.altervista.org/wp-content/uploads/2017/09/Che-cos%C3%A8-il-project-manager-e-la-gestione-di-un-progetto-960x577.jpg)
 ###  1)_Breve_ _descrizione_ _idea_
 Il progetto che si intende realizzare consiste nel ristrutturare un appartamento rendendolo conforme ai miei gusti personali.
 ###  2)_Benefeci_ _attesi_ _della_ _sua_ _realizzazione_
 Risultati attesi:
-
+![Mappatura appartamento](http://www.fondazionemattei.it/j/images/mappa2.jpg)
 * Appartamento ristrutturato, aventi le seguenti caratteristiche: cucina, salotto, bagno,stanze da letto, sgabuzzino.
 * Ogni singola stanza deve essere arredata secondo lo stile minimalist.
 ![Foto_esempioappartamentominimalista](https://media.designerblog.it/i/int/interior-design-minimalista-in-un-appartamento-polacco/1.jpg)
@@ -15,11 +16,11 @@ Obiettivo principale: **Ristrutturare** **appartamento.**
 
 Obiettivi secondari:
 
-- L'appartamento deve essere previsto di una cucina di media grandezza avente un isola rettangolare che mi permetta di usufruirla durante pranzi e cene, un salotto relativamente grande che mi permetta di arredare un spazio relax, un bagno di media grandezza, due stanze da letto (una mia personale e l' altra per ospiti), uno sgabuzzino di media grandezza per contenere oggetti per la pulizia e viveri come scatolame e cibi a lunga conservazione.
-- Per realizzare l' appartamento secondo le mie preferenze mi occorre ristruttura l' appartamento e ridimensionarlo, occorrerà abbattere alcuni muri e ricostruirne altri secondo la mappatura creata dall' architetto.
+- L'appartamento, di grandeza di 40 mq, deve essere previsto di una cucina di media grandezza(10mq) avente un isola rettangolare che mi permetta di usufruirla durante pranzi e cene, un salotto relativamente grande che mi permetta di arredare un spazio relax(8 mq), un bagno di media grandezza (3mq), due stanze da letto (una mia personale [10mq] e l' altra per ospiti[7mq]), uno sgabuzzino di media grandezza (2mq) per contenere oggetti per la pulizia e viveri come scatolame e cibi a lunga conservazione.
+- Per realizzare l' appartamento secondo le mie preferenze mi occorre ristrutturare l' appartamento e ridimensionarlo, occorrerà abbattere alcuni muri e ricostruirne altri secondo la mappatura creata dall' architetto.
 - Tutta la casa deve essere arredata secondo uno stile minimalist.
 - L' intero progetto deve essere eseguito entro 3 mesi dal giorno in cui si sono avviati i lavori.
-- Il buget deve essere limitato, possibilità di accettare costi aggiuntivi in caso di imprevisti.
+- Il budget deve essere limitato(massimo 20000 euro), possibilità di accettare costi aggiuntivi in caso di imprevisti.
 - La qualità delle materie deve essere alta.
 ###  4)_Attori_ _principali_ _e_ _il_ _loro_ _ruolo_  
 Per realizzare il mio progetto ho bisogno,secondo un ordine prestabilito:
