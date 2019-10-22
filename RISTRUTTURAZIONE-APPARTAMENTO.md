@@ -13,7 +13,8 @@ Risultati attesi:
 ![Foto_esempioappartamentominimalista](https://media.designerblog.it/i/int/interior-design-minimalista-in-un-appartamento-polacco/1.jpg)
 
 _esempio_ _di_ _appartamento_ _minimalista_
-* Ogni stanza deve essere provvista di prese di corrente
+* Ogni stanza deve essere provvista di prese di corrente, finestre e strumenti elettronici in base al tipo di stanza (es. in bagno avremo bisogno di phone e lavatrice)
+
 ###   3)_Obiettivi_ _del_ _progetto_
 Obiettivo principale: **Ristrutturare** **appartamento.**
 
