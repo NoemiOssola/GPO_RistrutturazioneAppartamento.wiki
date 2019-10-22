@@ -1,4 +1,4 @@
-#**PROJECT** **CHARTER:** **Ristrutturazione** **appartamento**
+**PROJECT** **CHARTER:** **Ristrutturazione** **appartamento**
 ###  1)_Breve_ _descrizione_ _idea_
 Il progetto che si intende realizzare consiste nel ristrutturare un appartamento rendendolo conforme ai miei gusti personali.
 ###  2)_Benefeci_ _attesi_ _della_ _sua_ _realizzazione_
@@ -54,3 +54,22 @@ i)comprare mobilio e arredamenti. Da preferire piccoli negozi di paese e non sit
 i) negli ultimi giorni di lavoro, pensare al trasferimento e alla completazione dell' arredamento
 
 ### 6) _Analisi_ _dei_ _rischi_ 
+Definizione dei possibili rischi di progetto con lo scopo di prevenire:
+- Proprietario appartamento: permessi non dati, comporterà all' annullamento del progetto (rischio elevato e non modificabile)
+- Adetto comunale:i permessi comunali stabiliti non coerenti con il lavoro che devo svolgere, in tal caso il mio progetto deve essere adattati ai permessi prestabiliti (rischio che non comporta all' annullamento del mio proggetto, ma una modifica significativa)
+- Architetto: aumento prezzo del lavoro svolto (aumento prezzi per la manodoper, comporterà alla necessità di dover spendere più soldi per la realizzazione)
+- Azienda edile: aumento prezzi delle materie prime e variazioni accordi con i "fornitori"
+
+Per prevenire i rischi necessito di stabilire una somma in modo tale da coprire imprevisti e incidenti. La somma sarà di circa i 1/4 del costo del progetto totale.
+### 7) _Piano_ _logico_ _-_ _temporale_ 
+
+### 8) _Piano_ _dei_ _costi_ 
+Piano relativo ai singoli costi e minini del progetto
+500 euro  = permessi comunali (adetto comunale)
+2000 euro = realizzazione progetto architetto (architetto)
+15000 euro = ristrutturazione dell' appartamento (azienda edile)
+4500 euro = riserva per imprevisti
+### 9) _Procedure_ _di_ _verifica_ _dell'_ _avanzamento_ _lavori_ _e_ _di_ _comunicazione_
+Le modalità di verifica dello stato di avanzamento saranno stabilite periodicamente con una frequenza di 15 giorni lavorativi, nel momento in cui esse non verranno rispettate si procederà a chiedere motivazioni e riscatti all' azienda edile. 
+
+
