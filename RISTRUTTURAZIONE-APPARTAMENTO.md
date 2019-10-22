@@ -7,6 +7,7 @@ Risultati attesi:
 * Appartamento ristrutturato, aventi le seguenti caratteristiche: cucina, salotto, bagno,stanze da letto, sgabuzzino.
 * Ogni singola stanza deve essere arredata secondo lo stile minimalist.
 ![Foto_esempioappartamentominimalista](https://media.designerblog.it/i/int/interior-design-minimalista-in-un-appartamento-polacco/1.jpg)
+
 _esempio_ _di_ _appartamento_ _minimalista_
 * Ogni stanza deve essere provvista di prese di corrente
 ###   3)_Obiettivi_ _del_ _progetto_
