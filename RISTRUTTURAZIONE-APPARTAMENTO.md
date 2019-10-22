@@ -1,5 +1,4 @@
-**PROJECT** **CHARTER:** **Ristrutturazione** **appartamento**
-![Mappatura appartamento](https://www.google.com/search?q=appartamento+mappa&client=firefox-b-d&source=lnms&tbm=isch&sa=X&ved=0ahUKEwizoMeDnq_lAhXPLFAKHR-4CZwQ_AUIEigC&biw=1366&bih=626#imgrc=nnoONQxOe7nmuM:)
+**PROJECT** **CHARTER:** **Ristrutturazione** **appartamento**![Mappatura appartamento](https://www.google.com/search?q=appartamento+mappa&client=firefox-b-d&source=lnms&tbm=isch&sa=X&ved=0ahUKEwizoMeDnq_lAhXPLFAKHR-4CZwQ_AUIEigC&biw=1366&bih=626#imgrc=nnoONQxOe7nmuM:)
 ###  1)_Breve_ _descrizione_ _idea_
 Il progetto che si intende realizzare consiste nel ristrutturare un appartamento rendendolo conforme ai miei gusti personali.
 ###  2)_Benefeci_ _attesi_ _della_ _sua_ _realizzazione_
