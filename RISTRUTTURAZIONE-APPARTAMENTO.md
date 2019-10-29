@@ -87,6 +87,7 @@ Per prevenire i rischi necessito di stabilire una somma in modo tale da coprire 
 ***
 
 ### 7) _Piano_ _logico_ _-_ _temporale_ 
+![DiagrammaGantt](![Untitled timeline](https://user-images.githubusercontent.com/56298927/67746682-43392d80-fa27-11e9-9a0c-7cac8da85d98.png))
 ***
 
 ### 8) _Piano_ _dei_ _costi_ 
