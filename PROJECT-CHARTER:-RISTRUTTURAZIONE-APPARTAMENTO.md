@@ -18,7 +18,7 @@ Risultati attesi:
 
 
 _esempio_ _di_ _appartamento_ _minimalista_
-* Ogni stanza deve essere provvista di prese di corrente, finestre e strumenti elettronici in base al tipo di stanza 
+* Ogni stanza deve essere provvista di finestre e strumenti elettronici(che verranno comprati nel momento dell' "acquisto arredamento") in base al tipo di stanza 
 (es. in bagno avremo bisogno di phone e lavatrice)
 
 ***
