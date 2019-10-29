@@ -1,0 +1,1 @@
+Ho capito che stavo crescendo quando ho dovuto abbandonare la mia bellissima casa nel Canavese, dove vivevo con i miei genitori.
