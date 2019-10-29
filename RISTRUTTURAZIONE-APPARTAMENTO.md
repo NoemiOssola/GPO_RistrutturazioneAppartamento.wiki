@@ -87,6 +87,7 @@ Per prevenire i rischi necessito di stabilire una somma in modo tale da coprire 
 ***
 
 ### 7) _Piano_ _logico_ _-_ _temporale_ 
+***
 
 ### 8) _Piano_ _dei_ _costi_ 
 Piano relativo ai singoli costi e minini del progetto
@@ -94,6 +95,8 @@ Piano relativo ai singoli costi e minini del progetto
 2000 euro = realizzazione progetto architetto (architetto)
 15000 euro = ristrutturazione dell' appartamento (azienda edile)
 4500 euro = riserva per imprevisti
+***
+
 ### 9) _Procedure_ _di_ _verifica_ _dell'_ _avanzamento_ _lavori_ _e_ _di_ _comunicazione_
 Le modalità di verifica dello stato di avanzamento saranno stabilite periodicamente con una frequenza di 15 giorni lavorativi, nel momento in cui esse non verranno rispettate si procederà a chiedere motivazioni e riscatti all' azienda edile. 
 
