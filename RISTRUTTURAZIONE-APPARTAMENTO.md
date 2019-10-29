@@ -1,7 +1,7 @@
 **PROJECT** **CHARTER:** **Ristrutturazione** **appartamento**
 
 ![Foto_progetto](https://blog.secretary.it/wp-content/uploads/2019/01/Project-management.jpg)
-***
+
 
 ###  1)_Breve_ _descrizione_ _idea_
 Il progetto che si intende realizzare consiste nel ristrutturare un appartamento rendendolo conforme ai miei gusti personali.
