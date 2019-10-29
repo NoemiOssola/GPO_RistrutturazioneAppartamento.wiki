@@ -1,9 +1,12 @@
 **PROJECT** **CHARTER:** **Ristrutturazione** **appartamento**
 
 ![Foto_progetto](https://blog.secretary.it/wp-content/uploads/2019/01/Project-management.jpg)
+***
 
 ###  1)_Breve_ _descrizione_ _idea_
 Il progetto che si intende realizzare consiste nel ristrutturare un appartamento rendendolo conforme ai miei gusti personali.
+***
+
 ###  2)_Benefeci_ _attesi_ _della_ _sua_ _realizzazione_
 Risultati attesi:
 
@@ -12,9 +15,13 @@ Risultati attesi:
 * Ogni singola stanza deve essere arredata secondo lo stile minimalist.
 ![Foto_esempioappartamentominimalista](https://media.designerblog.it/i/int/interior-design-minimalista-in-un-appartamento-polacco/1.jpg)
 
+
+
 _esempio_ _di_ _appartamento_ _minimalista_
 * Ogni stanza deve essere provvista di prese di corrente, finestre e strumenti elettronici in base al tipo di stanza 
 (es. in bagno avremo bisogno di phone e lavatrice)
+
+***
 
 ###   3)_Obiettivi_ _del_ _progetto_
 Obiettivo principale: **Ristrutturare** **appartamento.**
@@ -27,6 +34,9 @@ Obiettivi secondari:
 - L' intero progetto deve essere eseguito entro 3 mesi dal giorno in cui si sono avviati i lavori.
 - Il budget deve essere limitato(massimo 20000 euro), possibilità di accettare costi aggiuntivi in caso di imprevisti.
 - La qualità delle materie deve essere alta.
+***
+
+
 ###  4)_Attori_ _principali_ _e_ _il_ _loro_ _ruolo_  
 Per realizzare il mio progetto ho bisogno,secondo un ordine prestabilito:
 
@@ -39,6 +49,8 @@ Per realizzare il mio progetto ho bisogno,secondo un ordine prestabilito:
 - Architetto: compito di realizzare la mappatura della mia casa secondo le mie preferenze e secondo la fisionomia dell' appartamento.
 
 - Azienda edile: dopo la conferma dell' avvio del progetto, ristrutturare l' appartento entro i tempi predefiniti
+***
+
 ### 5)_Ambito_ _del_ _progetto_
 Scomposizione del progetto:
 
@@ -62,6 +74,8 @@ i)comprare mobilio e arredamenti. Da preferire piccoli negozi di paese e non sit
 
 i) negli ultimi giorni di lavoro, pensare al trasferimento e alla completazione dell' arredamento
 
+***
+
 ### 6) _Analisi_ _dei_ _rischi_ 
 Definizione dei possibili rischi di progetto con lo scopo di prevenire:
 - Proprietario appartamento: permessi non dati, comporterà all' annullamento del progetto (rischio elevato e non modificabile)
@@ -70,6 +84,8 @@ Definizione dei possibili rischi di progetto con lo scopo di prevenire:
 - Azienda edile: aumento prezzi delle materie prime e variazioni accordi con i "fornitori"
 
 Per prevenire i rischi necessito di stabilire una somma in modo tale da coprire imprevisti e incidenti. La somma sarà di circa i 1/4 del costo del progetto totale.
+***
+
 ### 7) _Piano_ _logico_ _-_ _temporale_ 
 
 ### 8) _Piano_ _dei_ _costi_ 
