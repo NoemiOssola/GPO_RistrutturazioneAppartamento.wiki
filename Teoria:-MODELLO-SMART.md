@@ -2,11 +2,11 @@
 
 Per _MODELLO SMART_ si intende la realizzazione di obiettivi aventi le seguenti caratteristiche:
 
-**SPECIFICO** = l' obiettivo deve essere chiaro, contenuto, limitato e definito.
+**SPECIFICO** = l' obiettivo deve essere chiaro, contenuto, limitato e definito. Bisogna specificare le azioni che è necessario intrapprendere.
 
 ***
 
-**MISURABILE** = l' obiettivo ha criteri anticipati di valutazione pratica.
+**MISURABILE** = l' obiettivo ha criteri anticipati di valutazione pratica. Esso deve essere coerente con i nostri valori e orientati da essi.
 
 ***
 
@@ -14,7 +14,7 @@ Per _MODELLO SMART_ si intende la realizzazione di obiettivi aventi le seguenti 
 
 ***
 
-**REALISTICO** = l' obiettivo si basa su risorse effettivamente disponibili.
+**REALISTICO** = l' obiettivo si basa su risorse effettivamente disponibili. Esso deve essere realisticamente alla nostra portata.
 
 ***
 
