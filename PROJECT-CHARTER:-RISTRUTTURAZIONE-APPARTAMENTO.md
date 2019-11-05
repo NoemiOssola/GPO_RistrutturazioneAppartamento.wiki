@@ -3,11 +3,11 @@
 ![Foto_progetto](https://blog.secretary.it/wp-content/uploads/2019/01/Project-management.jpg)
 
 
-###  1)_Breve_ _descrizione_ _idea_
+###  1) _Breve_ _descrizione_ _idea_
 Il progetto che si intende realizzare consiste nel ristrutturare un appartamento rendendolo conforme ai miei gusti personali.
 ***
 
-###  2)_Benefeci_ _attesi_ _della_ _sua_ _realizzazione_
+###  2) _Benefeci_ _attesi_ _della_ _sua_ _realizzazione_
 Risultati attesi:
 
 ![Mappatura appartamento](http://www.fondazionemattei.it/j/images/mappa2.jpg)
@@ -24,7 +24,7 @@ _esempio_ _di_ _appartamento_ _minimalista_
 
 ***
 
-###   3)_Obiettivi_ _del_ _progetto_
+###   3) _Obiettivi_ _del_ _progetto_
 Obiettivo principale: **Ristrutturare** **appartamento.**
 
 Obiettivi secondari:
@@ -38,7 +38,7 @@ Obiettivi secondari:
 ***
 
 
-###  4)_Attori_ _principali_ _e_ _il_ _loro_ _ruolo_  
+###  4) _Attori_ _principali_ _e_ _il_ _loro_ _ruolo_  
 Per realizzare il mio progetto ho bisogno,secondo un ordine prestabilito:
 
 - io: ruolo di project menager e committente
@@ -52,7 +52,7 @@ Per realizzare il mio progetto ho bisogno,secondo un ordine prestabilito:
 - Azienda edile: dopo la conferma dell' avvio del progetto, ristrutturare l' appartento entro i tempi predefiniti
 ***
 
-### 5)_Ambito_ _del_ _progetto_
+### 5) _Ambito_ _del_ _progetto_
 Scomposizione del progetto:
 
 a) idealizzare il progetto, pensare e annotare ciò che preferire per la realizzazione
@@ -84,7 +84,8 @@ Definizione dei possibili rischi di progetto con lo scopo di prevenire:
 - Architetto: aumento prezzo del lavoro svolto (aumento prezzi per la manodoper, comporterà alla necessità di dover spendere più soldi per la realizzazione)
 - Azienda edile: aumento prezzi delle materie prime e variazioni accordi con i "fornitori"
 
-Per prevenire i rischi necessito di stabilire una somma in modo tale da coprire imprevisti e incidenti. La somma sarà di circa i 1/4 del costo del progetto totale.
+Per prevenire i rischi necessito di stabilire una somma in modo tale da coprire imprevisti e incidenti. 
+La somma sarà di circa i 1/4 del costo del progetto totale.
 ***
 
 ### 7) _Piano_ _logico_ _-_ _temporale_ 
@@ -94,6 +95,7 @@ Diagramma di Gantt, strumento utile per la pianificazione del progetto (grazie a
 
 ### 8) _Piano_ _dei_ _costi_ 
 Piano relativo ai singoli costi e minini del progetto. I costi sono approssimativi.
+
 500 euro  = permessi comunali (adetto comunale)
 2000 euro = realizzazione progetto architetto (architetto)
 15000 euro = ristrutturazione dell' appartamento (azienda edile)
@@ -102,6 +104,7 @@ Piano relativo ai singoli costi e minini del progetto. I costi sono approssimati
 
 ### 9) _Procedure_ _di_ _verifica_ _dell'_ _avanzamento_ _lavori_ _e_ _di_ _comunicazione_
 Le modalità di verifica dello stato di avanzamento saranno stabilite periodicamente con una frequenza di n giorni lavorativi, nel momento in cui esse non verranno rispettate si procederà a chiedere motivazioni e riscatti all' azienda edile. 
+
 E' possibile venire a conoscenza delle singole verifiche che verranno effettuate consultando il diagramma di Gantt posto al numero 7 di questo Project Charter.
 
 
