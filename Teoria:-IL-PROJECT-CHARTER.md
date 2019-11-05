@@ -1,6 +1,9 @@
-Il** Project Charter** è uno schema utilizzato per la realizzazione di un progetto. Esso è costituto da 9 punti.
+Il **Project Charter** è uno schema utilizzato per la realizzazione di un progetto. Esso è costituto da 9 punti.
 Il Project Menager per creare un buon progetto deve studiare ogni singolo punto, scrivendo in un documento specifico.
+
 Esso verrà utilizzato per consulatazioni e chiarimenti.
+
+![pc](https://thedigitalprojectmanager.com/wp-content/uploads/2018/11/project-charter-featured-image.png)
 
 1) _BREVE DESCRIZIONE DELL' IDEA_
 
