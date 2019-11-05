@@ -1,0 +1,1 @@
+Il **modello smart** 
