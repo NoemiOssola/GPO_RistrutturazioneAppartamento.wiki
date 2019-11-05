@@ -88,11 +88,12 @@ Per prevenire i rischi necessito di stabilire una somma in modo tale da coprire 
 ***
 
 ### 7) _Piano_ _logico_ _-_ _temporale_ 
+Diagramma di Gantt, strumento utile per la pianificazione del progetto (grazie ai compiti di ogni singolo attore e alle scadenze)
 ![Untitled timeline](https://user-images.githubusercontent.com/56298927/67746682-43392d80-fa27-11e9-9a0c-7cac8da85d98.png)
 ***
 
 ### 8) _Piano_ _dei_ _costi_ 
-Piano relativo ai singoli costi e minini del progetto
+Piano relativo ai singoli costi e minini del progetto. I costi sono approssimativi.
 500 euro  = permessi comunali (adetto comunale)
 2000 euro = realizzazione progetto architetto (architetto)
 15000 euro = ristrutturazione dell' appartamento (azienda edile)
@@ -100,6 +101,7 @@ Piano relativo ai singoli costi e minini del progetto
 ***
 
 ### 9) _Procedure_ _di_ _verifica_ _dell'_ _avanzamento_ _lavori_ _e_ _di_ _comunicazione_
-Le modalità di verifica dello stato di avanzamento saranno stabilite periodicamente con una frequenza di 15 giorni lavorativi, nel momento in cui esse non verranno rispettate si procederà a chiedere motivazioni e riscatti all' azienda edile. 
+Le modalità di verifica dello stato di avanzamento saranno stabilite periodicamente con una frequenza di n giorni lavorativi, nel momento in cui esse non verranno rispettate si procederà a chiedere motivazioni e riscatti all' azienda edile. 
+E' possibile venire a conoscenza delle singole verifiche che verranno effettuate consultando il diagramma di Gantt posto al numero 7 di questo Project Charter.
 
 
